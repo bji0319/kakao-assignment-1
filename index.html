@@ -1,62 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo App</title>
-    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main class="todo-app">
-      <section class="todo-panel" aria-labelledby="appTitle">
-        <div class="todo-header">
-          <p class="eyebrow">Productivity</p>
-          <h1 id="appTitle">Todo App</h1>
-        </div>
-
-        <div class="month-navigation" aria-label="월 이동">
-          <button class="date-move-button" id="previousMonthButton" type="button">이전 달</button>
-          <p class="month-display" id="monthDisplay"></p>
-          <button class="date-move-button" id="nextMonthButton" type="button">다음 달</button>
-        </div>
-
-        <div class="calendar" aria-label="날짜 선택 캘린더">
-          <div class="calendar-weekdays" aria-hidden="true">
-            <span>일</span>
-            <span>월</span>
-            <span>화</span>
-            <span>수</span>
-            <span>목</span>
-            <span>금</span>
-            <span>토</span>
-          </div>
-          <div class="calendar-days" id="calendarDays"></div>
-        </div>
-
-        <form class="todo-form" id="todoForm">
-          <label class="sr-only" for="todoInput">Todo 입력</label>
-          <input
-            id="todoInput"
-            class="todo-input"
-            type="text"
-            placeholder="선택한 날짜의 할 일을 입력하세요"
-            autocomplete="off"
-          />
-          <button class="primary-button" type="submit">추가</button>
-        </form>
-
-        <p class="message" id="message" aria-live="polite"></p>
-
-        <div class="filter-tabs" aria-label="Todo 상태 필터">
-          <button class="filter-tab active" type="button" data-filter="all">전체</button>
-          <button class="filter-tab" type="button" data-filter="active">진행 중</button>
-          <button class="filter-tab" type="button" data-filter="completed">완료</button>
-        </div>
-
-        <ul class="todo-list" id="todoList" aria-label="Todo 목록"></ul>
-      </section>
-    </main>
-
-    <script src="app.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
